@@ -1,0 +1,715 @@
+.extra-info {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.info-block {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.info-label {
+    color: #ffffff;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 5px;
+}
+
+#sunrisetimeYRNO, #sunsettimeYRNO, #sunrisetimeNinjas, #sunsettimeNinjas,
+#sunrisetimeOpenWeather, #sunsettimeOpenWeather {
+    color: #ffffff;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+
+.item + .item {
+    margin-left: 20px;
+}
+
+h2 {
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    display: inline;
+    padding: 10px 10px 10px 10px;
+    line-height: 14px;
+    font-size: 45px;
+    background-color:  rgba(18, 32, 38, 0.5);
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    overflow-x: hidden;
+}
+
+.border-item {
+    width: calc((100% - 40px)/3);
+    max-width: 450px;
+    min-height: 450px;
+    padding: 20px 30px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.397), 0 16px 20px rgba(0,0,0,0.2);
+    background-color: rgba(18, 32, 38, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-weather {
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.main-temp-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.main-temp {
+    font-size: 35px !important;
+    line-height: 1em;
+}
+
+.temp-unit {
+    color: #ffffff;
+    font-size: 150%;
+    font-family: Arial, sans-serif;
+    display: inline-block;
+}
+
+.weather-details {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 0 10px;
+}
+
+.weather-item {
+    flex: 1;
+    text-align: center;
+    margin: 0 5px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.weather-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.weather-label {
+    color: #ffffff;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 5px;
+}
+
+.unit {
+    color: #ffffff;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    font-size: 24px;
+    padding: 10px 0 10px 0;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    justify-content: flex-start;
+}
+
+p1 {
+    font-size: 24px;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.dev-details {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.locationResult{
+    text-align: center;
+}
+
+#temperatureYRNO, #cloud_area_fractionYRNO, #wind_speedYRNO, #relative_humidityYRNO,
+#temperatureOpenWeather, #cloud_area_fractionOpenWeather, #wind_speedOpenWeather, #relative_humidityOpenWeather,
+#temperatureNinjas, #cloud_area_fractionNinjas, #wind_speedNinjas, #relative_humidityNinjas {
+    text-align: center;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 180%;
+    display: inline-block;
+}
+
+header {
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 2%;
+    text-align: center;
+    font-size: 40px;
+}
+
+footer {
+    margin-top: 30px;
+    color: #421e06;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    min-width: 100%;
+    min-height: 100px;
+    position: relative;
+    z-index: 1000;
+    /* box-shadow: 0 4px 12px rgba(0,0,0,0.2), 0 16px 20px rgba(0,0,0,0.2); */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.397), 0 16px 20px rgba(0,0,0,0.2);
+    background-color: rgba(18, 32, 38, 0.5);
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+nav li {
+    margin: 0 40px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+
+
+
+footer {
+    background-color: rgba(18, 32, 38, 0.658);
+    padding: 40px 0;
+    margin-top: 50px;
+    width: 100%;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.developer-info, .contact-form {
+    flex: 1;
+    padding: 0 20px;
+}
+
+.developer-info h3, .contact-form h3 {
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+}
+
+.social-link {
+    color: #7191f9;
+    text-decoration: none;
+}
+
+.social-link:hover {
+    text-decoration: underline;
+}
+
+
+.contact-form {
+    background-color: rgba(18, 32, 38, 0.5);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 600px;
+    box-sizing: border-box;
+}
+
+.contact-form h3 {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.form-icon {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgba(113, 145, 249, 0.3);
+    border-radius: 4px;
+    background-color: rgba(18, 32, 38, 0.5);
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+    padding-top: 15px;
+}
+
+
+.form-group input::placeholder,
+    .form-group textarea::placeholder {
+        color: rgba(255, 255, 255, 0.6);
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+        outline: none;
+        border-color: rgba(113, 145, 249, 0.8);
+        box-shadow: 0 0 12px rgba(113, 145, 249, 0.3);
+    }
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+    margin-bottom: 0;
+}
+
+.submit-btn {
+    background-color: rgba(113, 145, 249, 0.3);
+    color: white;
+    border: 1px solid rgba(113, 145, 249, 0.5);
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.submit-btn:hover {
+    background-color: rgba(113, 145, 249, 0.5);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+/* .search-icon {
+    position: absolute;
+    left: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 18px;
+    z-index: 2;
+} */
+    
+#cityInput {
+    width: 550px;
+    height: 50px;
+    padding: 12px 20px;
+    border: 1px solid rgba(113, 145, 249, 0.3);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background-color: rgba(18, 32, 38, 0.5);
+    border-radius: 4px;
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#cityInput::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+#cityInput:focus {
+    outline: none;
+    border-color: rgba(113, 145, 249, 0.7);
+    box-shadow: 0 0 8px rgba(113, 145, 249, 0.3);
+}
+
+#searchButton {
+    background-color: rgba(110, 142, 248, 0.514);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 95px;
+    height: 75px;
+    text-align: center;
+    line-height: normal;
+}
+
+#searchButton:hover {
+    background-color: rgba(113, 145, 249, 0.7);
+    transform: translateY(-2px);
+}
+
+#searchButton:active {
+    transform: translateY(0);
+}
+
+.search-container {
+    text-align: center;
+    margin: 20px auto 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+    /* max-width: 500px; */
+}
+
+.hourly-btn, .css-modal-checkbox, .css-modal-checkbox-ninjas,
+.css-modal-checkbox-openweather {
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: rgba(113, 145, 249, 0.7);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.css-modal-input {
+    display: none;
+}
+
+.css-modal-checkbox-container {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Общие стили для всех модальных окон */
+#css-modal-checkbox, 
+#css-modal-checkbox-ninjas, 
+#css-modal-checkbox-openweather {
+    display: none;
+}
+
+#css-modal-checkbox + .cmc,
+#css-modal-checkbox-ninjas + .css-modal,
+#css-modal-checkbox-openweather + .css-modal {
+    display: none;
+}
+
+#css-modal-checkbox:checked + .cmc,
+#css-modal-checkbox-ninjas:checked + .css-modal,
+#css-modal-checkbox-openweather:checked + .css-modal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 4;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    animation: bg 0.5s ease;
+    background: rgba(18, 32, 38, 0.5);
+}
+
+#css-modal-checkbox:checked + .cmc .cmt,
+#css-modal-checkbox-ninjas:checked + .css-modal .css-modal-content,
+#css-modal-checkbox-openweather:checked + .css-modal .css-modal-content {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    padding: 20px;
+    width: 80%;
+    max-width: 600px;
+    max-height: 70%;
+    background-color: rgba(18, 32, 38, 0.7);
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.488), 0 16px 20px rgba(255, 255, 255, 0.296);
+    text-align: center;
+    overflow: auto;
+    animation: scale 0.5s ease;
+    transition: 0.5s;
+}
+
+/* Кнопка закрытия */
+.css-modal-close {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    z-index: 10;
+    top: 20px;
+    right: 20px;
+    background-color: rgba(18, 32, 38, 0.7);
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    border-radius: 50%;
+}
+
+.css-modal-close::after {
+    content: "\2715";
+    display: block;
+    font-size: 24px;
+    color: inherit;
+    line-height: 50px;
+    text-align: center;
+}
+
+.css-modal-close:hover {
+    transform: rotate(90deg);
+}
+
+.cmc {
+    display: none; /* Скрываем все модальные окна по умолчанию */
+}
+
+@keyframes bg {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes scale {
+    from { transform: scale(0.8); }
+    to { transform: scale(1); }
+}
+
+@keyframes move {
+    from { transform: translateY(-20px); }
+    to { transform: translateY(0); }
+}
+
+header {
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 2%;
+    text-align: center;
+    font-size: 40px;
+}
+
+
+
+nav li {
+    margin: 0 40px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+nav a {
+    display: block;
+    padding: 20px 10px;
+    color: #ffffff;
+    font-size: 25px;
+    line-height: 60px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+}
+
+nav a.a1 {
+    font-size: 35px;
+    text-align: left;
+}
+
+nav a:hover {
+    text-decoration: none;
+    color: #7191f9f1;
+    transform: translateY(-2px);
+}
+
+
+
+
+
+
+
+#css-modal-checkbox:checked + .cmc,
+#css-modal-checkbox-openweather:checked + .cmc {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 4;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    animation: bg 0.5s ease;
+    background: rgba(18, 32, 38, 0.5);
+}
+
+/* Контент модальных окон */
+#css-modal-checkbox:checked + .cmc .cmt,
+#css-modal-checkbox-openweather:checked + .cmc .cmt {
+    width: 95%;
+    max-width: 1200px;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: rgba(18, 32, 38, 0.7);
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.488), 0 16px 20px rgba(255, 255, 255, 0.296);
+    text-align: center;
+    overflow: auto;
+    animation: scale 0.5s ease;
+    transition: 0.5s;
+    border-radius: 8px;
+    max-height: 90vh;
+}
+
+/* Контейнер с прогнозом */
+.cmt .border-item {
+    width: 100%;
+    padding: 20px;
+    background-color: rgba(18, 32, 38, 0.7);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.397), 0 16px 20px rgba(0,0,0,0.2);
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+/* Заголовок города */
+.cmt .border-item p {
+    font-size: 24px;
+    color: #ffffff;
+    margin: 0 0 20px 0;
+    text-align: center;
+}
+
+.cmt .border-item p i.fas {
+    margin-right: 10px;
+}
+
+/* Контейнер для почасовых данных */
+.cmt .hourly-container,
+.cmt .hourly-containerOW {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+/* Блок для каждого часа - горизонтальное расположение */
+.cmt .hour-block {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Метка часа */
+.cmt .hour-label {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    min-width: 80px;
+    padding: 5px 10px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    text-align: center;
+}
+
+/* Контейнер с погодной информацией - в строку */
+.cmt .weather-info {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px 30px;
+    width: 100%;
+}
+
+/* Группа погодных данных - в строку */
+.cmt .weather-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Иконки погоды */
+.cmt .weather-icon {
+    display: flex;
+    align-items: center;
+}
+
+.cmt .weather-icon img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/* Текстовые элементы */
+.cmt .weather-label {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.cmt [id^="temperature"],
+.cmt [id^="cloud_area_fraction"],
+.cmt [id^="wind_speed"],
+.cmt [id^="relative_humidity"] {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.cmt .unit {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    white-space: nowrap;
+}
